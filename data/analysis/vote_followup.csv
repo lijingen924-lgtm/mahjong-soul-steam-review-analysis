@@ -1,0 +1,5 @@
+change_band,reviews,matched,negative_dec,positive_dec,negative_recent
+1-599 minutes,117,117,113,4,30
+600+ minutes,92,92,90,2,68
+no increase,244,244,244,0,0
+unmatched,8,0,0,0,0

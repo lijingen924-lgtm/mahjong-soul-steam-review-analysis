@@ -1,0 +1,7 @@
+version,screen,n,tp,fp,fn,tn,precision,recall,f1
+frozen,v1,190,14,1,47,128,0.933333,0.229508,0.368421
+frozen,strict,190,6,0,55,129,1.0,0.098361,0.179104
+frozen,broad,190,13,2,48,127,0.866667,0.213115,0.342105
+targeted_recheck,v1,191,13,2,46,130,0.866667,0.220339,0.351351
+targeted_recheck,strict,191,6,0,53,132,1.0,0.101695,0.184615
+targeted_recheck,broad,191,12,4,47,128,0.75,0.20339,0.32

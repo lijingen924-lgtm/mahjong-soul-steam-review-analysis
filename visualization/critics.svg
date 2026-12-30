@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 362" width="960" height="362">
+<title>Share of matched September critics who added Steam time by December</title>
+<rect width="960" height="362" fill="#fcfbf8"/>
+<g fill="#162d46" font-family="Arial, sans-serif" font-size="20">
+<text x="28" y="44" font-family="Georgia, serif" font-size="30">Who logged more Steam time by December?</text>
+<g fill="#565c61" font-size="16"><text x="28" y="86">Hours at review</text><text x="218" y="86">0%</text><text x="468" y="86" text-anchor="middle">50%</text><text x="718" y="86" text-anchor="end">100%</text><text x="932" y="86" text-anchor="end">Added / matched</text></g>
+<path d="M218 100V298 M468 100V298 M718 100V298" stroke="#c7c8c6"/>
+<text x="28" y="126">Under 10</text><rect x="218" y="111" width="80.99" height="16" fill="#b53b23"/><text x="800" y="126" text-anchor="end" font-weight="700">16.2%</text><text x="932" y="126" text-anchor="end">23 / 142</text>
+<text x="28" y="166">10 to under 25</text><rect x="218" y="151" width="212.12" height="16" fill="#b53b23"/><text x="800" y="166" text-anchor="end" font-weight="700">42.4%</text><text x="932" y="166" text-anchor="end">28 / 66</text>
+<text x="28" y="206">25 to under 75</text><rect x="218" y="191" width="255.32" height="16" fill="#b53b23"/><text x="800" y="206" text-anchor="end" font-weight="700">51.1%</text><text x="932" y="206" text-anchor="end">48 / 94</text>
+<text x="28" y="246">75 to under 200</text><rect x="218" y="231" width="367.82" height="16" fill="#b53b23"/><text x="800" y="246" text-anchor="end" font-weight="700">73.6%</text><text x="932" y="246" text-anchor="end">64 / 87</text>
+<text x="28" y="286">200+</text><rect x="218" y="271" width="359.38" height="16" fill="#b53b23"/><text x="800" y="286" text-anchor="end" font-weight="700">71.9%</text><text x="932" y="286" text-anchor="end">46 / 64</text>
+<text x="28" y="338" font-size="17">Global Steam edition  ·  Negative vote in September 2026  ·  At least one extra minute by December</text></g></svg>

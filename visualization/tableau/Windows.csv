@@ -1,0 +1,7 @@
+WindowOrder,Period,Vote,WithTime,Matched
+1,September snapshot to December,Negative,209,453
+2,Review time to December,Negative,348,453
+3,Final 14 days,Negative,101,453
+1,September snapshot to December,Positive,922,1526
+2,Review time to December,Positive,1427,1526
+3,Final 14 days,Positive,458,1526
