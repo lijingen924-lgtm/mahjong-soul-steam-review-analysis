@@ -1,0 +1,11 @@
+Hours,Vote,Baseline,Matched,Added,Added10h,Recent,BandOrder
+<10,Negative,144,142,23,5,8,1
+<10,Positive,458,456,168,47,61,1
+10-<25,Negative,67,66,28,4,11,2
+10-<25,Positive,338,335,182,66,75,2
+25-<75,Negative,97,94,48,19,20,3
+25-<75,Positive,397,392,281,126,134,3
+75-<200,Negative,88,87,64,37,35,4
+75-<200,Positive,245,243,201,113,122,4
+200+,Negative,65,64,46,27,27,5
+200+,Positive,101,100,90,69,66,5

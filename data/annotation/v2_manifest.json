@@ -1,0 +1,12 @@
+{
+  "blind_sha256": "45a68bce68c5d8a8361ade34505fcae5f47c6b7a5a4f64133dab7f7d20e67667",
+  "reserved_unique_texts": 197,
+  "screen_sha256": "41b929684244d39e27e44b96003c10ac25275ccec6fa2189395506391e805d17",
+  "prior_screen_sha256": "65fc080270686de614e5e55377a89e117a16014e822e17e12d881782dc5f957a",
+  "n": 10210,
+  "prior_sample_rows": 200,
+  "eligible": 8762,
+  "reserved": 200,
+  "reserved_id_sha256": "8da6134ccc769176cfd5102d48d20f79d76d52f76cf1dd458fe96b5b13f78b06",
+  "seed": 20261229
+}

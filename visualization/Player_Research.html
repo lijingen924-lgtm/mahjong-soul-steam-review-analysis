@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mahjong Soul | Negative reviews and subsequent Steam playtime</title>
+<style>
+:root{--ink:#162d46;--accent:#b53b23;--muted:#565c61;--line:#c7c8c6;--paper:#fcfbf8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/24px Arial,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1232px;margin:auto;padding:32px 56px 48px}
+header,footer,.bar,.axis{display:flex;align-items:baseline;justify-content:space-between}
+header,.label,.axis,footer{font-size:12px;line-height:16px;letter-spacing:1px;text-transform:uppercase}
+header{padding-bottom:16px;border-bottom:2px solid;gap:12px;flex-wrap:wrap}
+h1,h2,.hero strong{font-family:Georgia,serif;font-weight:400;margin:0;text-wrap:balance}
+h1{font-size:76px;line-height:80px;letter-spacing:-3px}
+h2{font-size:36px;line-height:40px;letter-spacing:-1px}
+p,figure{margin:0}
+.hero,article,.decision{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;row-gap:24px}
+.hero{padding:56px 0 48px;align-items:end}
+.hero div:first-child{grid-column:1/9}
+.hero div:last-child{grid-column:9/-1}
+.hero strong{display:block;font-size:92px;line-height:96px;color:var(--accent);letter-spacing:-4px}
+.hero p{max-width:540px;margin-top:12px;font-size:18px;line-height:28px}
+.hero div:last-child p{margin-top:8px;font-size:16px;line-height:24px}
+article,.decision{border-top:1px solid var(--ink);padding:32px 0 40px;break-inside:avoid}
+.intro{grid-column:1/5}
+.label{display:block;color:var(--accent);margin-bottom:16px;font-weight:700}
+.intro p,.decision p{margin-top:16px}
+figure{grid-column:5/-1;display:flex;flex-wrap:wrap;align-content:start;column-gap:24px;min-width:0}
+input{position:absolute;opacity:0;width:1px;height:1px}
+label,summary{cursor:pointer}
+label{font-size:15px;line-height:20px;color:var(--muted);padding:0 0 8px;border-bottom:2px solid transparent}
+input:checked+label{color:var(--accent);border-color:currentColor}
+input:focus-visible+label,summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+label:hover,summary:hover{color:var(--accent)}
+section{display:none;order:2;width:100%;min-width:0}
+input:checked+label+section{display:block}
+.axis,.bar{display:grid;grid-template-columns:80px minmax(0,1fr) 60px 96px;gap:12px;align-items:center}
+.axis{color:var(--muted);font-size:11px;letter-spacing:0.4px;margin:20px 0 8px}
+.axis span:nth-child(2){display:flex;justify-content:space-between}
+.axis span:nth-child(n+3),.bar b,.bar small{text-align:right}
+.bar{font-size:15px;line-height:20px;min-height:40px}
+.bar div{height:12px;background:#e3e4e3}
+.bar i{display:block;height:100%;background:var(--ink)}
+.bar small{font-size:14px;color:var(--muted)}
+section p,details{font-size:14px;line-height:20px;color:var(--muted)}
+section p{margin-top:16px}
+details{grid-column:5/-1;border-top:1px solid var(--line);padding-top:12px}
+summary{color:var(--ink)}
+details p{margin-top:8px;max-width:76ch}
+.baseline .intro{grid-column:9/-1;grid-row:1}
+.baseline figure,.baseline details{grid-column:1/9}
+.baseline .bar div{height:1px;background:var(--line)}
+.baseline .bar i{position:relative;background:var(--ink)}
+.baseline .bar i:after{position:absolute;content:"";right:-1px;top:-6px;height:12px;border-right:3px solid var(--ink)}
+.decision h2{grid-column:1/7}
+.decision div{grid-column:7/-1}
+.decision p:first-child{margin:0}
+footer{border-top:1px solid var(--line);padding-top:16px;gap:24px;color:var(--muted);text-transform:none;letter-spacing:0;line-height:20px}
+footer span:first-child{max-width:760px}
+@media(max-width:1020px){main{padding:28px 32px}h1{font-size:60px;line-height:64px}.hero strong{font-size:72px;line-height:80px}h2{font-size:32px;line-height:36px}}
+@media(max-width:800px){main{padding:24px}.hero,article,.decision{display:block;padding:28px 0}.hero div:last-child{margin-top:20px}.hero strong{font-size:64px;line-height:68px}.hero p{font-size:16px;line-height:24px}.hero div:last-child p{max-width:32ch}figure,details,.decision div{margin-top:24px}header,footer{align-items:start;flex-direction:column;gap:8px}h1{font-size:48px;line-height:52px;letter-spacing:-2px}.label{margin-bottom:12px}}
+@media(max-width:520px){main{padding:20px 16px}.bar,.axis{grid-template-columns:56px minmax(0,1fr) 44px 68px;gap:8px}.bar,.bar small{font-size:12px}.axis{font-size:10px}.axis span:nth-child(2) span:nth-child(2){display:none}figure{column-gap:16px}label{font-size:14px}h1{font-size:40px;line-height:44px}}
+@media print{main{padding:0}body{background:white}figure{display:block}section,input+label+section{display:block;margin:8px 0 20px}input,label{display:none}section::before{content:attr(data-print-title);display:block;font-weight:700;margin-bottom:8px;break-after:avoid}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}article{break-inside:auto}section,table{page-break-inside:avoid;break-inside:avoid}}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{padding:12px 4px;text-align:right;border-bottom:1px solid var(--line);font-weight:400}th:first-child{text-align:left}thead th{font-size:13px;line-height:16px;vertical-align:bottom}td:nth-child(4){color:var(--accent);font-weight:bold}figcaption{font:14px/20px Arial;color:var(--muted);margin-top:16px}
+@media(max-width:600px){table,thead th{font-size:12px;line-height:16px}td,th{padding:8px 2px}thead th{max-width:52px;overflow-wrap:anywhere}}
+table[aria-label^="Activity by September"] td{white-space:nowrap}
+@media(max-width:600px){table[aria-label^="Activity by September"] td{white-space:normal}table[aria-label^="Activity by September"] td span{display:block}}
+tr.primary-period>*{color:var(--accent);font-weight:700}
+a{display:inline-block;padding:8px 0;color:var(--ink);text-underline-offset:4px}
+a:hover,a:focus-visible{color:var(--accent)}
+.hero nav{margin-top:16px;font-size:16px;line-height:24px}
+#outcomes td:nth-child(4){color:inherit;font-weight:400}
+#outcomes td:nth-child(3){color:var(--accent);font-weight:700}
+#outcomes tfoot>* >*{border-bottom:0;border-top:1px solid var(--ink)}
+@media print{nav{display:none}}
+</style>
+</head>
+<body><main>
+<header><b>Mahjong Soul &nbsp; / &nbsp; Player research</b><span>Global edition &nbsp; · &nbsp; Steam &nbsp; · &nbsp; Sep–Dec 2026</span></header>
+<div class="hero"><div><h1>Nearly half of matched critics logged more Steam time</h1><p>We matched 1,979 of 2,000 September reviews to a December snapshot and compared recorded Steam playtime.</p><nav><a href="#outcomes">See December vote counts</a></nav></div>
+<div><strong>46.1%</strong><p>209 of 453 matched critics logged more Steam time between September and December. From review time to December, the share was 76.8%. In December, 203 of those 209 still displayed a negative vote.</p></div></div>
+<article>
+<div class="intro"><span class="label">Time windows</span><h2>When did the clock start?</h2><p>Of 244 critics with no increase between snapshots, 139 had already added time after writing their review. The remaining 105 showed no increase in either period.</p></div>
+<figure><table aria-label="Activity by September vote and measurement period"><thead><tr><th>Period ending in December</th><th>Negative</th><th>Positive</th></tr></thead><tbody><tr class="primary-period"><th scope="row">From September snapshot</th><td>209/453 <span>(46.1%)</span></td><td>922/1,526 <span>(60.4%)</span></td></tr><tr><th scope="row">From review time</th><td>348/453 <span>(76.8%)</span></td><td>1,427/1,526 <span>(93.5%)</span></td></tr><tr><th scope="row">Final 14 days</th><td>101/453 <span>(22.3%)</span></td><td>458/1,526 <span>(30.0%)</span></td></tr></tbody></table><figcaption>Each column uses the same matched reviewers throughout. The periods overlap. Older reviews had more time to accumulate minutes, so the main analysis starts at the September snapshot.</figcaption></figure>
+<details><summary>See the four groups and the sensitivity check</summary><p>Among critics, 139 added time only between review and September, 11 only between September and December, 198 in both periods and 105 in neither. The final 14 days fall within the second period.</p><p>We used the review-time minutes saved in September. For 22 critics and 29 positive reviewers this field changed by December. Using December’s revised values would change only the cumulative counts from review time to December, to 346 negative and 1,424 positive reviewers.</p></details>
+</article>
+<article>
+<div class="intro"><span class="label">01 &nbsp; / &nbsp; Follow-up</span><h2>How much time did critics add between snapshots?</h2><p>Of the 92 critics who added at least ten hours, 64 had already played for 75 hours or more when they reviewed the game. Match length varies, so 75 hours alone cannot establish skill or rank.</p></div>
+<figure aria-label="Additional Steam play among matched negative reviewers by hours at review"><input type="radio" name="activity" id="activity0" checked><label for="activity0">Any increase</label><section data-print-title="Any increase"><div class="axis"><span>Hours</span><span><span>0%</span><span>50%</span><span>100%</span></span><span>Share</span><span>Count / N</span></div><div class="bar"><span>Under 10</span><div><i style="width:16.197%"></i></div><b>16.2%</b><small>23 / 142</small></div><div class="bar"><span>10–<25</span><div><i style="width:42.424%"></i></div><b>42.4%</b><small>28 / 66</small></div><div class="bar"><span>25–<75</span><div><i style="width:51.064%"></i></div><b>51.1%</b><small>48 / 94</small></div><div class="bar"><span>75–<200</span><div><i style="width:73.563%"></i></div><b>73.6%</b><small>64 / 87</small></div><div class="bar"><span>200+</span><div><i style="width:71.875%"></i></div><b>71.9%</b><small>46 / 64</small></div><p>Each rate uses matched negative reviewers in the same playtime group. Hours refer to Steam time at review.</p></section><input type="radio" name="activity" id="activity1" ><label for="activity1">10+ more hours</label><section data-print-title="10+ more hours"><div class="axis"><span>Hours</span><span><span>0%</span><span>50%</span><span>100%</span></span><span>Share</span><span>Count / N</span></div><div class="bar"><span>Under 10</span><div><i style="width:3.521%"></i></div><b>3.5%</b><small>5 / 142</small></div><div class="bar"><span>10–<25</span><div><i style="width:6.061%"></i></div><b>6.1%</b><small>4 / 66</small></div><div class="bar"><span>25–<75</span><div><i style="width:20.213%"></i></div><b>20.2%</b><small>19 / 94</small></div><div class="bar"><span>75–<200</span><div><i style="width:42.529%"></i></div><b>42.5%</b><small>37 / 87</small></div><div class="bar"><span>200+</span><div><i style="width:42.188%"></i></div><b>42.2%</b><small>27 / 64</small></div><p>Each rate shows the share of matched negative reviewers in that group who added at least 600 minutes.</p></section></figure>
+<details><summary>How did activity before the September snapshot affect the comparison?</summary><p>46.14% of negative reviewers and 60.42% of positive reviewers logged more time. When both groups were weighted to the same mix of prior activity, the gap narrowed from −14.28 to −4.35 percentage points (95% bootstrap interval −9.28 to 0.72).</p><p>Prior activity counts minutes added between the recorded review time and September. We grouped reviewers into zero, 1–599 and 600+ minutes.</p></details>
+</article>
+<article>
+<div class="intro"><span class="label">02 &nbsp; / &nbsp; Recent activity</span><h2>Longer play histories went with more recent play</h2><p>Across both vote groups, 559 of 1,979 reviewers logged time in the 14 days before the December snapshot. Among those active reviewers, median minutes rose across all five groups.</p></div>
+<figure><table aria-label="Activity by Steam hours at review for both votes"><thead><tr><th>Hours at review</th><th>All</th><th>Recent</th><th>Recent %</th><th>Both parts of follow-up</th><th>Median min</th></tr></thead><tbody><tr><th scope="row">Under 10</th><td>598</td><td>69</td><td>11.5%</td><td>65</td><td>77</td></tr><tr><th scope="row">10–<25</th><td>401</td><td>86</td><td>21.4%</td><td>81</td><td>86</td></tr><tr><th scope="row">25–<75</th><td>486</td><td>154</td><td>31.7%</td><td>152</td><td>134</td></tr><tr><th scope="row">75–<200</th><td>330</td><td>157</td><td>47.6%</td><td>155</td><td>186</td></tr><tr><th scope="row">200+</th><td>164</td><td>93</td><td>56.7%</td><td>93</td><td>349</td></tr></tbody></table><figcaption>Recent % uses everyone in the row. Median minutes use only those with recent activity. We subtract recent minutes from the September to December increase to estimate earlier play. One session can span both periods.</figcaption></figure>
+<details><summary>Does the gap between vote groups vary with hours?</summary><p>Among those active between September and the start of the final 14 days, 99 of 207 critics (47.8%) and 447 of 911 positive reviewers (49.1%) logged recent time. The difference was −1.24 percentage points (95% interval −8.69 to +6.27). This subset requires activity during the first part of follow-up.</p><p>Across all 1,979 matches, tests of the interaction between vote and hours at review found no clear variation in the odds ratio for any increase (p = .263) or recent play (p = .469), controlling for review language and creation month. The ten-hour result was sensitive to model choice and multiple testing. We cannot conclude the groups behave identically.</p></details>
+</article>
+<article class="baseline">
+<div class="intro"><span class="label">03 &nbsp; / &nbsp; September</span><h2>Recommendations peaked at 10 to under 25 hours</h2><p>At 200 hours or more, about three in five reviewers recommended the game. Each group contains different reviewers.</p></div>
+<figure aria-label="Positive recommendation share by hours at review"><input type="radio" name="vote" id="vote0" checked><label for="vote0">Observed</label><section data-print-title="Observed"><div class="axis"><span>Hours</span><span><span>0%</span><span>50%</span><span>100%</span></span><span>Share</span><span>Count / N</span></div><div class="bar"><span>Under 10</span><div><i style="width:76.080%"></i></div><b>76.1%</b><small>458 / 602</small></div><div class="bar"><span>10–<25</span><div><i style="width:83.457%"></i></div><b>83.5%</b><small>338 / 405</small></div><div class="bar"><span>25–<75</span><div><i style="width:80.364%"></i></div><b>80.4%</b><small>397 / 494</small></div><div class="bar"><span>75–<200</span><div><i style="width:73.574%"></i></div><b>73.6%</b><small>245 / 333</small></div><div class="bar"><span>200+</span><div><i style="width:60.843%"></i></div><b>60.8%</b><small>101 / 166</small></div><p>All 2,000 September reviews are included, even if a December match was unavailable.</p></section><input type="radio" name="vote" id="vote1" ><label for="vote1">Adjusted</label><section data-print-title="Adjusted"><div class="axis"><span>Hours</span><span><span>0%</span><span>50%</span><span>100%</span></span><span>Share</span><span>Group n</span></div><div class="bar"><span>Under 10</span><div><i style="width:75.740%"></i></div><b>75.7%</b><small>n = 602</small></div><div class="bar"><span>10–<25</span><div><i style="width:83.174%"></i></div><b>83.2%</b><small>n = 405</small></div><div class="bar"><span>25–<75</span><div><i style="width:79.750%"></i></div><b>79.7%</b><small>n = 494</small></div><div class="bar"><span>75–<200</span><div><i style="width:74.707%"></i></div><b>74.7%</b><small>n = 333</small></div><div class="bar"><span>200+</span><div><i style="width:63.204%"></i></div><b>63.2%</b><small>n = 166</small></div><p>Model estimates share the September language and review-month mix. Sample counts describe the observed groups. The adjusted 200+ group is 12.54 points below the under-10 group (approximate 95% interval −20.46 to −4.61).</p></section></figure>
+<details><summary>What does the adjustment measure?</summary><p>The logistic model applies a common distribution of review languages and creation months across five playtime groups. A separate natural spline on log-transformed hours improved fit over a single linear term (LR 70.04, 3 df). This comparison cannot establish how an individual changed their opinion.</p></details>
+</article>
+<article>
+<div class="intro"><span class="label">04 &nbsp; / &nbsp; Review language</span><h2>The gap narrowed after balancing playtime</h2><p>Of the critics in each group, 38.4% of English reviewers and 19.4% of Korean reviewers had fewer than ten hours at review.</p></div>
+<figure><table aria-label="Share of critics with additional Steam minutes"><thead><tr><th>Comparison</th><th>English</th><th>Korean</th><th>Gap (pp)</th></tr></thead><tbody><tr><th scope="row">Observed</th><td>41.08%</td><td>53.53%</td><td>+12.45</td></tr><tr><th scope="row">Same hours mix</th><td>45.59%</td><td>48.14%</td><td>+2.55</td></tr><tr><th scope="row">Same hours and month mix</th><td>45.89%</td><td>48.23%</td><td>+2.34</td></tr></tbody></table><figcaption>Among 355 matched critics, 76 of 185 English and 91 of 170 Korean reviewers added minutes. The gap is Korean minus English in percentage points. The adjusted 95% interval spans −7.05 to +11.72 points.</figcaption></figure>
+<details><summary>Why avoid country labels?</summary><p>Steam records the language tag of a review. In a separate check of the Chinese edition, 307 of 582 reviews tagged English contained Han characters. Even fluent English cannot establish a writer’s nationality or location.</p></details>
+</article>
+<article class="baseline">
+<div class="intro"><span class="label">05 &nbsp; / &nbsp; Text validation</span><h2>Keywords missed most fairness concerns</h2><p>A separate sample of 200 Simplified Chinese reviews included 10 uncertain cases. The table covers the other 190. Each row shows how a broad keyword rule handled the human labels.</p></div>
+<figure><table aria-label="Keyword results for clear human labels"><thead><tr><th>Human judgment</th><th>Flagged</th><th>Unflagged</th><th>Total</th></tr></thead><tbody><tr><th scope="row">Fairness concern</th><td>13</td><td>48</td><td>61</td></tr><tr><th scope="row">No fairness concern</th><td>2</td><td>127</td><td>129</td></tr></tbody></table><figcaption>The screen found 13 of 61 concerns (21.3% recall). Of the 15 flagged reviews, 13 raised a concern (86.7% precision). Use the screen to locate examples. It cannot tell us why 209 global critics added time between snapshots.</figcaption></figure>
+<details><summary>What counts as a fairness concern?</summary><p>The reviewer explicitly or implicitly attributes an unfair outcome to the system. Frustration after a loss alone does not meet that standard. The labels describe perceptions and cannot verify how the game dealt tiles.</p></details>
+</article>
+<article id="outcomes">
+<div class="intro"><span class="label">06 &nbsp; / &nbsp; Interview recruitment</span><h2>90 of 92 still had a negative vote after adding at least ten hours</h2><p>A review can stay unchanged even when the player’s opinion shifts. Ask about their current experience before showing them the old review.</p></div>
+<figure><table aria-label="December votes of September critics who added Steam time"><thead><tr><th>Time added</th><th>Critics</th><th>Negative in Dec</th><th>Positive in Dec</th></tr></thead><tbody><tr><th scope="row">1–599 min</th><td>117</td><td>113</td><td>4</td></tr><tr><th scope="row">600+ min</th><td>92</td><td>90</td><td>2</td></tr></tbody><tfoot><tr><th scope="row">Total</th><td>209</td><td>203</td><td>6</td></tr></tfoot></table><figcaption>Of 453 matched September critics, 244 had no increase. The remaining 209 appear here. The two rows are mutually exclusive. Votes describe the December snapshot, not a new survey.</figcaption></figure>
+</article>
+<div class="decision"><h2>What happened between the review and the next match?</h2><div><p>Recruit 12 volunteers. Include six critics and three positive reviewers who added minutes from September to December, plus three critics without an increase then. In that last group, distinguish earlier play from no increase since review. Ask what they planned to do before the match and when they next played, including on other platforms.</p><p>If several players struggle to explain the same decision, test an optional replay explanation. Measure what they understand separately from how much they trust the game. These interviews and tests are proposals.</p></div></div>
+<footer><span>September votes define the groups. The follow-up excludes 21 unmatched reviews. Steam minutes cannot establish fixed-window retention or churn. The exact September collection time is unavailable.</span><span>Global follow-up · Steam app 2739990</span></footer>
+</main></body></html>

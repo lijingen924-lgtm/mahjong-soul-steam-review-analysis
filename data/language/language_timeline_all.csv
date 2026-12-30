@@ -1,0 +1,7 @@
+period,script,n,positive,played_since,played_aug_on,recent,english_cues,cues_played,pinyin_candidates
+before,han_present,196,103,152.0,151.0,28,0,0.0,0
+before,latin_no_han,180,107,127.0,127.0,20,56,44.0,3
+before,other,10,8,9.0,9.0,1,0,0.0,0
+since,han_present,111,33,,,35,0,,0
+since,latin_no_han,78,23,,,22,27,,0
+since,other,7,2,,,5,0,,0

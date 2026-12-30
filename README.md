@@ -1,136 +1,40 @@
-# Analysis of “Mahjong Soul” Steam Reviews
+# Mahjong Soul | What happened after a negative Steam review?
 
-## Project Overview
+**209 of 453 matched negative reviewers (46.1%) logged more Steam time between September and December 2026.** Of the 92 who added at least ten hours, 90 still had a negative recommendation on record in December.
 
-This project analyzes 2,000 recent Steam reviews for *Mahjong Soul* to examine how recommendation rates vary over time, across review languages, and among player playtime groups. An end-to-end Python workflow was used for API data collection, cleaning, feature engineering, aggregation, logistic regression, and exploratory topic analysis. Two interactive Tableau Public dashboards present the overall results and the playtime deep-dive analysis.
-## Research Questions
+[Dashboard](visualization/Player_Research.html) · [SQL queries](sql/checks/answers.sql) · [Database schema](sql/schema.sql) · [Full analysis](docs/Analysis.md) · [Product brief](docs/product/Product_Decisions.md)
 
-* How has the positive review rate changed over time?
-* Are there differences in the positive review rate among reviews in different languages?
-* How does the positive review rate differ among players in different playtime ranges?
-* Is player playtime significantly associated with recommendation status after controlling for language and review month?
-* Do the topics mentioned in negative reviews differ between long-playtime and shorter-playtime players?
+![The share adding time was 16.2%, 42.4%, 51.1%, 73.6% and 71.9% across five increasing playtime groups.](visualization/critics.svg)
 
-## Data Sources
+The two groups with at least 75 hours at review accounted for 64 of the 92 reviewers who added ten hours or more. These groups offer a starting point for interviews. Hours alone cannot establish skill or rank.
 
-Review data were collected via the Steam API from *Mahjong Soul* (Steam App ID: `2739990`). The dataset contains 2,000 recent reviews. The raw dataset is excluded because it contains full review text, but it can be regenerated using the collection script. Because Steam reviews change over time, rerunning the script may produce results that differ from those reported here.
-## Tools and Methods
+## What should the product team do?
 
-* **Python:** API data collection, data cleaning, aggregation, and logistic regression analysis
-* **Pandas and NumPy:** Data preparation and transformation
-* **Statsmodels:** Logistic regression analysis at the review level
-* **Tableau Public:** Dashboards and data visualization
-* **Git and GitHub:** Version control and project documentation management
-* **SciPy:** Fisher’s exact tests for exploratory topic comparisons
+Ask players whether they would recommend the game today **before** showing them their earlier review. An unchanged vote could reflect an unresolved concern or a review the player never revisited. The [proposed 12 interviews](docs/product/Player_Interviews.md) include reviewers with and without added time. No interviews or gameplay experiments have been conducted for this study.
 
-## Key Findings
+## How the evidence was checked
 
-* The overall positive review rate was 76.95%.
-* The continuous logistic model found no significant linear association between playtime and recommendation after controlling for language and review month (OR = 0.963, p = .484).
-* The categorical model found significant nonlinear differences across playtime groups (LR p < .001).
-* Compared with players under 10 hours, the 10–25 hour group had higher odds of recommending the game (OR = 1.62, p = .005), while the 200+ hour group had lower odds (OR = 0.53, p = .001).
-* In the exploratory keyword analysis of English and Korean negative reviews, selected complaint themes appeared more frequently in reviews from the 200+ hour group. These patterns depend on the keyword definitions and should be interpreted cautiously.
-* These findings represent associations and do not establish causation.
+| Question | Evidence | Implementation |
+|---|---|---|
+| Who entered the comparison? | 1,979 of 2,000 global Steam reviews matched by app and review ID. Eight of 461 negative reviews lacked a match and remain unknown. | [Snapshot join](sql/schema.sql) · [Vote counts](data/analysis/vote_followup.csv) |
+| Why does the starting point matter? | Counting from the playtime recorded at review gives 76.8%. That includes 139 critics whose only increase came before the September snapshot. | [Window definitions](docs/validation/Window_Audit_EN.md) · [SQL](sql/interval_audit.sql) |
+| Did review language matter? | The Korean minus English gap in added-time rates fell from 12.45 to 2.55 percentage points after balancing prior playtime. Language tags do not identify countries. | [Weights](data/language/language_bands.csv) · [Analysis](docs/Language_EN.md) |
+| Can keywords identify perceived unfairness? | In a separate Simplified Chinese sample, a broad rule found 13 of 61 clear concerns. Its low recall rules out estimating prevalence from hits alone. | [Labeling rules](docs/annotation/Annotation_Guidelines_EN.md) · [Validation](data/annotation/validation_v2_metrics.csv) |
 
-## Statistical Analysis
+These estimates describe Steam reviewers. The snapshots cannot establish retention, churn, player motives or whether tiles were dealt fairly.
 
-Two logistic regression models were used to examine the relationship between playtime and recommendation status while controlling for review language and review month.
+## Run the public checks
 
-The continuous model found no significant linear association between playtime and recommendation status (OR = 0.963, 95% CI [0.865, 1.071], p = .484).
-
-However, the categorical model found significant nonlinear differences across playtime groups (LR p < .001). Compared with players under 10 hours, the 10–25 hour group had higher odds of recommending the game (OR = 1.62, p = .005), while the 200+ hour group had lower odds (OR = 0.53, p = .001).
-
-These results indicate an association rather than a causal relationship.
-
-## Additional Analysis
-
-### Playtime Group Regression
-
-A categorical logistic regression was used to examine nonlinear differences across five playtime groups while controlling for review language and review month.
-
-### Language and Playtime Analysis
-
-A heatmap compares positive review rates across language and playtime segments. Segments with fewer than 20 reviews are excluded to reduce instability from small sample sizes.
-
-### Negative Review Topic Analysis
-
-English and Korean negative reviews were classified using a bilingual keyword-based approach. The analysis compares topic prevalence between players with over 200 hours and those with under 200 hours. Categories may overlap, and the results should be interpreted as exploratory.
-
-## Dashboards
-
-[View the interactive dashboard on Tableau Public](https://public.tableau.com/views/mahjongsoulanalysis/PlaytimeDeepDive?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
-
-### Overview Dashboard
-
-![Overview Dashboard](Mahjong-Soul-Overview.png)
-
-### Playtime Deep Dive
-
-![Playtime Deep Dive](Mahjong-Soul-Playtime-Deep-Dive.png)
-
-### Playtime Deep Dive
-
-![Playtime Deep Dive](Mahjong-Soul-Playtime-Deep-Dive.png)
-
-## Key Repository Files
-
-* `Steam_reviews_global.py` — Collects and processes Steam review data
-* `logistic_analysis.py` — Performs logistic regression analysis at the review level
-* `language_analysis.csv` — Review statistics categorized by language
-* `monthly_analysis.csv` — Monthly review statistics
-* `playtime_analysis.csv` — Review statistics grouped by playtime
-* `logistic_regression_results.csv` — Logistic regression results
-* `requirements.txt` — Required Python packages
-* `playtime_group_analysis.py` — Runs categorical playtime-group logistic regression
-* `playtime_group_regression_results.csv` — Regression estimates by playtime group
-* `playtime_language_analysis.py` — Produces language-by-playtime statistics
-* `playtime_language_analysis.csv` — Data used for the heatmap
-* `review_topic_analysis.py` — Performs exploratory negative-review topic analysis
-* `negative_review_topic_comparison.csv` — Topic comparison results
-* `Mahjong-Soul-Overview.png` — Overview dashboard preview
-* `Mahjong-Soul-Playtime-Deep-Dive.png` — Playtime deep-dive dashboard preview
-
-## How to Run
-
-The analysis scripts expect the generated raw dataset, `mahjong_soul_steam_reviews_2000.csv`, to be stored in the repository root. The file is excluded from GitHub because it contains full review text and can be regenerated using the collection script.
-
-Install the required Python packages:
+From the repository root, use Python 3.13 with its standard library. No API call or private data is needed.
 
 ```bash
-pip install -r requirements.txt
+python3 run.py check
 ```
 
-Collect and process Steam review data:
+The [check](tests/portfolio_check.py) runs the production SQL on synthetic edge cases, recomputes four results from published counts and verifies the chart. The first query should return 461 baseline critics, 453 matches, 209 increases, 203 still negative among those increases and 46.14%.
 
-```bash
-python Steam_reviews_global.py
-```
+Download the dashboard HTML and open it locally to switch between any increase and at least ten hours. See the [reading guide](START_HERE.md) for the full test suite, [Tableau inputs](visualization/tableau) for aggregate CSVs and [methods](docs/Methods.md) for the scope of public verification. The original snapshots and account IDs are excluded. Model refits require private inputs.
 
-Run the logistic regression analysis:
+## Project contributions
 
-```bash
-python logistic_analysis.py
-```
-Run the categorical playtime-group regression:
-
-```bash
-python playtime_group_analysis.py
-```
-Generate the language-by-playtime data:
-
-```bash
-python playtime_language_analysis.py
-```
-Run the exploratory negative-review topic analysis:
-```bash
-python review_topic_analysis.py
-```
-## Limitations
-
-* This analysis uses a sample of 2,000 recent reviews, not all historical reviews.
-* Steam reviews are the result of user-initiated behavior and may not be representative of the entire player base.
-* Data for the start and end months is incomplete.
-* Observational data can only identify correlations; it cannot establish causation.
-* Some variables related to Steam purchases have only a single value and cannot be included in the regression analysis as control variables.
-* The keyword-based topic classification is exploratory, categories may overlap, and the results are limited to English and Korean negative reviews.
-* Language–playtime segments with fewer than 20 reviews were excluded from the heatmap to avoid presenting unstable percentages.
+Jingen Li framed the study, built the original Tableau views, reviewed AI-assisted code, labeled 300 reviews and revisited 16 difficult cases. AI assisted with implementation, testing and documentation. The current dashboard uses HTML. The [method audit](docs/validation/Audit_EN.md) explains why the original Tableau topic comparisons were retired.

@@ -5,3 +5,18 @@ __pycache__/
 
 # Raw review datasets
 mahjong_soul_steam_reviews*.csv
+# Local-only V2 inputs and artifacts
+*.sqlite*
+*.tsv
+private/
+dec/
+*.tmp
+holdout*.csv
+pilot.csv
+*_mapping.csv
+.venv/
+
+.ruff_cache/
+
+/scratch/
+/rebuilt/
